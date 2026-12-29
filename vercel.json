@@ -1,6 +1,11 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "outputDirectory": "public",
+  "rewrites": [
+    { "source": "/manifest/zh-Hans", "destination": "/zh-Hans/manifest.json" },
+    { "source": "/api/projects/dotabyss/manifest/zh-Hans", "destination": "/zh-Hans/manifest.json" },
+    { "source": "/dotabyss/zh-Hans/:path*", "destination": "/zh-Hans/:path*" }
+  ],
   "headers": [
     {
       "source": "/(.*)",
